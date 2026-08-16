@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Có một điều anh muốn nói...</title>
+
+    <!-- Meta tags for social sharing -->
+    <meta property="og:title" content="Có một điều anh muốn nói...">
+    <meta property="og:description" content="Mở ra xem nhé ❤️">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Elements -->
+    <div class="hearts-bg" id="hearts-bg"></div>
+
+    <!-- Audio Player -->
+    <audio id="bg-music" loop>
+        <!-- THAY FILE NHẠC Ở ĐÂY: đổi src thành assets/music.mp3 -->
+        <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+    <button id="music-toggle" class="music-toggle hidden">
+        <i class="fas fa-volume-up"></i>
+    </button>
+
+    <!-- 1. Opening Screen -->
+    <section id="opening-screen" class="screen active">
+        <div class="content-wrapper">
+            <h1 class="cursive-title fade-in-up">Có một điều anh muốn nói với em... <i
+                    class="fas fa-heart heart-icon"></i></h1>
+            <div class="envelope-container">
+                <div class="envelope" id="envelope">
+                    <div class="flap"></div>
+                    <div class="body"></div>
+                    <div class="heart-seal"><i class="fas fa-heart"></i></div>
+                </div>
+            </div>
+            <button id="open-btn" class="btn pulse">Mở ra xem 💌</button>
+        </div>
+    </section>
+
+    <!-- 2. Main Content Screen -->
+    <section id="main-content" class="screen hidden">
+
+        <!-- Messages Section -->
+        <div class="section messages-section visible">
+            <div class="message-container">
+                <p class="typewriter-text" id="msg-1">Không biết từ lúc nào...</p>
+                <p class="typewriter-text" id="msg-2">Anh bắt đầu mong chờ tin nhắn của em nhiều hơn.</p>
+                <p class="typewriter-text" id="msg-3">Mỗi lần thấy em cười...</p>
+                <p class="typewriter-text" id="msg-4">Anh cũng tự nhiên thấy vui theo.</p>
+                <p class="typewriter-text" id="msg-5">Và hình như...</p>
+                <h2 class="big-confession" id="msg-6">Anh thích em mất rồi ❤️</h2>
+            </div>
+        </div>
+
+        <!-- Memories Section -->
+        <div class="section memories-section hidden" id="memories">
+            <h2 class="section-title">Một vài khoảnh khắc anh rất thích 💕</h2>
+            <div class="polaroid-gallery">
+                <!-- THAY ẢNH VÀ CAPTION Ở ĐÂY -->
+                <div class="polaroid">
+                    <img src="assets/photo1.jpg" alt="Memory 1"
+                        onerror="this.src='https://via.placeholder.com/300x400/FFD6E7/6B4455?text=Photo+1'">
+                    <p class="caption">Một ngày rất bình thường, nhưng vì có em nên anh nhớ.</p>
+                </div>
+                <div class="polaroid">
+                    <img src="assets/photo2.jpg" alt="Memory 2"
+                        onerror="this.src='https://via.placeholder.com/300x400/F8BBD0/6B4455?text=Photo+2'">
+                    <p class="caption">Khoảnh khắc này chắc em không biết anh thích đến mức nào đâu 😌</p>
+                </div>
+                <div class="polaroid">
+                    <img src="assets/photo3.jpg" alt="Memory 3"
+                        onerror="this.src='https://via.placeholder.com/300x400/E78FB3/FFF8FB?text=Photo+3'">
+                    <p class="caption">Có những bức ảnh nhìn lại vẫn tự nhiên thấy vui.</p>
+                </div>
+                <!-- Thêm ảnh nếu cần -->
+            </div>
+        </div>
+
+        <!-- Timeline Section -->
+        <div class="section timeline-section hidden" id="timeline">
+            <h2 class="section-title">Chuyện của chúng mình ✨</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon">❤️</div>
+                    <div class="timeline-content">
+                        <h3>Lần đầu chúng ta nói chuyện</h3>
+                        <p>Mọi thứ bắt đầu rất bình thường...</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">💕</div>
+                    <div class="timeline-content">
+                        <h3>Ngày anh bắt đầu để ý em</h3>
+                        <p>Hình như từ lúc đó em xuất hiện trong suy nghĩ của anh hơi nhiều.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">🌷</div>
+                    <div class="timeline-content">
+                        <h3>Những lần nói chuyện cùng nhau</h3>
+                        <p>Càng nói chuyện lại càng muốn biết thêm về em.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">💌</div>
+                    <div class="timeline-content">
+                        <h3>Hôm nay</h3>
+                        <p>Anh quyết định nói điều mà anh đã giữ trong lòng.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Letter Section -->
+        <div class="section letter-section hidden" id="letter">
+            <div class="letter-card">
+                <h2 class="letter-title">Gửi em 💌</h2>
+                <div class="letter-content">
+                    <p>Anh không biết tương lai sẽ như thế nào.</p>
+                    <p>Nhưng anh biết rằng khoảng thời gian vừa rồi, có một người khiến anh vui hơn, mong chờ hơn và đôi
+                        khi cũng ngốc nghếch hơn một chút.</p>
+                    <p>Người đó là em.</p>
+                    <p>Anh thích cách em nói chuyện, thích những lúc em cười và cả những điều rất nhỏ mà có lẽ chính em
+                        cũng chẳng để ý.</p>
+                    <p>Anh không muốn chỉ giữ điều này trong lòng nữa.</p>
+                    <p>Vì vậy hôm nay anh muốn nghiêm túc hỏi em một câu...</p>
+                    <div class="letter-footer"><i class="fas fa-heart"></i></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Final Confession Section -->
+        <div class="section final-section hidden" id="final-confession">
+            <p class="small-text">Anh đã suy nghĩ khá lâu mới dám hỏi...</p>
+
+            <!-- THAY TÊN CÔ GÁI Ở ĐÂY -->
+            <h1 class="girl-name">BÍCH NGỌC</h1>
+            <h1 class="question">Làm người yêu anh nhé? ❤️</h1>
+
+            <div class="action-buttons">
+                <button id="btn-yes" class="btn-primary glow"><i class="fas fa-heart"></i> Em đồng ý</button>
+                <button id="btn-no" class="btn-secondary">🙈 Để em suy nghĩ</button>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer hidden" id="site-footer">
+            <p>Made with ❤️ just for you</p>
+            <!-- THAY NGÀY Ở ĐÂY -->
+            <p class="date">16.08.2026</p>
+        </footer>
+    </section>
+
+    <!-- Success Modal -->
+    <div id="success-modal" class="modal hidden">
+        <canvas id="confetti"></canvas>
+        <div class="modal-content">
+            <h1 class="bounce-in">YEAHHHH! ❤️</h1>
+            <p class="slide-in">Vậy là từ hôm nay anh chính thức có người yêu rồi 😳💕</p>
+            <p class="slide-in delay-1">Anh hứa sẽ cố gắng để quyết định hôm nay của em là một quyết định thật đáng giá.
+            </p>
+            <div class="screenshot-box slide-in delay-2">
+                <i class="fas fa-camera"></i>
+                <p>Screenshot màn hình này gửi cho anh nhé 😘</p>
+            </div>
+            <button id="btn-hug" class="btn-hug slide-in delay-3"><i class="fas fa-heart"></i> Gửi một cái ôm</button>
+
+            <!-- Hug Animation Container -->
+            <div id="hug-animation" class="hidden">
+                <i class="fas fa-heart left-heart"></i>
+                <i class="fas fa-heart right-heart"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
